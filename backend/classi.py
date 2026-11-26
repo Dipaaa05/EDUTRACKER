@@ -19,7 +19,7 @@ class Studente(Persona):
         # La conversione consente di validare anche voti ricevuti come testo.
         try:
             voto = float(voto)
-            if 0 <= voto <= 30:
+            if 18 <= voto <= 30:
                 return True
             else:
                 return False
